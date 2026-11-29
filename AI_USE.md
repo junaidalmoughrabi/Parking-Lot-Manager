@@ -1,6 +1,4 @@
 
-## AI tool used
-ChatGPT 
 
 ## How AI was used
 I used ChatGPT to assist with developing and understanding parts of the Parking Lot Manager project, including Python classes, methods, dictionaries, input validation, and saving and loading data from a text file.
